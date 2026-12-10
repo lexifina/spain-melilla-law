@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:36:35Z",
+ "generated": "2026-12-10T01:06:26Z",
  "latest": {
   "boe-autonomico|spain/melilla/acts": {
    "attempt": 1,
@@ -26,14 +26,14 @@
     "repo": 1,
     "source_in_scope": 1
    },
-   "check_id": "es-boe-autonomico-20261209T163302Z",
+   "check_id": "es-boe-autonomico-20261210T010335Z",
    "commits": null,
    "corpus": "spain/melilla/acts",
    "error": null,
-   "finished": "2026-12-09T16:33:08Z",
+   "finished": "2026-12-10T01:03:41Z",
    "flags": [],
    "gap": 0,
-   "note": "the BOE's list of 12507 consolidated norms (8878 Estatal, 3629 Autonómico) was read once at 15:29 UTC for the 20 Spanish corpora (check es-boe-estatal-20261209T152941Z); this repository's data run to 2026-10-30",
+   "note": "the BOE's list of 12507 consolidated norms (8878 Estatal, 3629 Autonómico) was read once at 00:02 UTC for the 20 Spanish corpora (check es-boe-estatal-20261210T000218Z); this repository's data run to 2026-10-30",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -50,7 +50,7 @@
    },
    "snapshot": "2026-12-09T13:05:08Z",
    "source": "boe-autonomico",
-   "started": "2026-12-09T16:33:02Z",
+   "started": "2026-12-10T01:03:35Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
